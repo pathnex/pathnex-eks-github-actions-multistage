@@ -1,0 +1,10 @@
+fullnameOverride: lab-monitoring
+kubeEtcd:
+  enabled: false
+kubeControllerManager:
+  enabled: false
+kubeScheduler:
+  enabled: false
+grafana:
+  enabled: false
+  forceDeployDashboards: true
