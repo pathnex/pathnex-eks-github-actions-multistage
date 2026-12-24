@@ -234,7 +234,6 @@ jobs:
         id: kube
       - name: Deploy application
         env:
-          IMAGE: ${{ needs.publish.outputs.image }}
           IMAGE_DIGEST: ${{ needs.publish.outputs.digest }}
           PATHNEX_REGISTRY_USER: ${{ secrets.PATHNEX_REGISTRY_USER }}
           PATHNEX_REGISTRY_TOKEN: ${{ secrets.PATHNEX_REGISTRY_TOKEN }}
